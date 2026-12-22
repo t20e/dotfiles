@@ -1,11 +1,25 @@
 {
+  "project_panel": {
+    "dock": "left"
+  },
+  "markdown_preview": {
+    "font_family": "JetBrains Mono"
+  },
+  "ui_font_family": "JetBrains Mono",
+  "buffer_font_size": 13.0,
+  "buffer_font_family": "JetBrains Mono",
+  "disable_ai": true,
+  "search": {
+    "case_sensitive": false
+  },
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
     "anthropic_retention": false
   },
-  "base_keymap": "VSCode",
+  "base_keymap": "Zed",
   "terminal": {
+    "font_family": "JetBrains Mono",
     "font_size": 12.0
   },
   "file_scan_exclusions": [],

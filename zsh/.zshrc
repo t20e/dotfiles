@@ -1,5 +1,3 @@
-
-
 # === Powerlevel10k ===
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
@@ -18,25 +16,20 @@ mkdir -p "$HOME/.cache/zsh/zcompdumps"
 export ZSH_COMPDUMP="$HOME/.cache/zsh/zcompdumps/.zcompdump"
 
 
-
-
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/Users/tonyavis/miniconda3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
+__conda_setup="$('$HOME/miniconda3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
 if [ $? -eq 0 ]; then
     eval "$__conda_setup"
 else
-    if [ -f "/Users/tonyavis/miniconda3/etc/profile.d/conda.sh" ]; then
-        . "/Users/tonyavis/miniconda3/etc/profile.d/conda.sh"
+    if [ -f "$HOME/miniconda3/etc/profile.d/conda.sh" ]; then
+        . "$HOME/miniconda3/etc/profile.d/conda.sh"
     else
-        export PATH="/Users/tonyavis/miniconda3/bin:$PATH"
+        export PATH="$HOME/miniconda3/bin:$PATH"
     fi
 fi
 unset __conda_setup
 # <<< conda initialize <<<
-
-
-
 
 
 # ====================== Oh My Zsh ======================
@@ -71,7 +64,6 @@ bindkey '^Q' backward-kill-line
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-
 
 
 # ====================== zsh-autocomplete Config ======================
@@ -119,4 +111,4 @@ _custom_conda_env_list() {
 compdef _custom_conda_env_list 'conda activate'
 
 # Created by `pipx` on 2026-04-06 21:41:16
-export PATH="$PATH:/Users/tonyavis/.local/bin"
+export PATH="$PATH:$HOME/.local/bin"
