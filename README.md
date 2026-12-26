@@ -47,13 +47,21 @@ stow zsh powerlevel10k ghostty zed
 # Stow anymore you want...
 
 exec zsh # Restart the shell
-
-# If error `chpwd_recent_filehandler:29: no such file or directory:`
-#     Run: mkdir -p ~/.local/share/zsh
-
-# Download Zed, Github Desktop, etc... 
-
 ```
+
+> [!TIP]
+> If error: chpwd_recent_filehandler:29: no such file or directory. Run: 
+> ```bash
+> mkdir -p ~/.local/share/zsh
+> ```
+
+5. Download Apps: Zed, Github Desktop, etc... 
+
+> [!IMPORTANT]
+> If you want to keep files in your home directory protected/inaccessible from other users on the machine, run:
+> ```bash
+> chmod 700 "$HOME"
+> ```
 
 ## Stowing New Tools To Dotfiles
 
